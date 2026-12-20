@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { gsap } from 'gsap'
 import {
   ArrowRight,
@@ -8,7 +8,9 @@ import {
   ShieldCheck,
   MapPin,
   Mail,
-  Phone
+  Phone,
+  Menu,
+  X
 } from 'lucide-react'
 import StudentPortal from './components/StudentPortal'
 import './App.css'
@@ -32,6 +34,14 @@ const programmes = [
     description: 'Preparing future leaders for examinations and higher education.',
     icon: GraduationCap
   }
+]
+
+const navigation = [
+  { label: 'Home', href: '#home' },
+  { label: 'Academics', href: '#academics' },
+  { label: 'Our School', href: '#about' },
+  { label: 'Admissions', href: '#admissions' },
+  { label: 'Student Portal', href: '#student-portal' }
 ]
 
 function Crest() {
@@ -75,6 +85,7 @@ function Brand() {
 
 function App() {
   const heroRef = useRef(null)
+  const [menuOpen, setMenuOpen] = useState(false)
 
   useEffect(() => {
     const context = gsap.context(() => {
@@ -90,21 +101,54 @@ function App() {
     return () => context.revert()
   }, [])
 
+  function closeMenu() {
+    setMenuOpen(false)
+  }
+
   return (
     <>
       <header className="header" id="home">
         <div className="container nav">
           <Brand />
-          <nav>
-            <a href="#home">Home</a>
-            <a href="#academics">Academics</a>
-            <a href="#about">Our School</a>
-            <a href="#admissions">Admissions</a>
-              <a href="#student-portal">Student Portal</a>
+
+          <nav
+            className={`nav-links ${menuOpen ? 'is-open' : ''}`}
+            id="main-navigation"
+            aria-label="Main navigation"
+          >
+            {navigation.map((item) => (
+              <a
+                href={item.href}
+                key={item.href}
+                onClick={closeMenu}
+              >
+                {item.label}
+              </a>
+            ))}
+
+            <a
+              className="mobile-enquire"
+              href="#admissions"
+              onClick={closeMenu}
+            >
+              Enquire Now <ArrowRight size={17} />
+            </a>
           </nav>
-          <a className="button button-gold" href="#admissions">
+
+          <a className="button button-gold desktop-enquire" href="#admissions">
             Enquire Now <ArrowRight size={17} />
           </a>
+
+          <button
+            type="button"
+            className="menu-toggle"
+            onClick={() => setMenuOpen((open) => !open)}
+            aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-expanded={menuOpen}
+            aria-controls="main-navigation"
+          >
+            {menuOpen ? <X size={25} /> : <Menu size={25} />}
+          </button>
         </div>
       </header>
 
@@ -147,7 +191,9 @@ function App() {
             <div className="programme-grid">
               {programmes.map(({ title, subtitle, description, icon: Icon }) => (
                 <article className="programme-card" key={title}>
-                  <div className="programme-icon"><Icon size={27} /></div>
+                  <div className="programme-icon">
+                    <Icon size={27} />
+                  </div>
                   <span className="programme-subtitle">{subtitle}</span>
                   <h3>{title}</h3>
                   <p>{description}</p>
@@ -180,8 +226,9 @@ function App() {
             </a>
           </div>
         </section>
+
         <StudentPortal />
-        </main>
+      </main>
 
       <footer className="footer" id="contact">
         <div className="container footer-content">
