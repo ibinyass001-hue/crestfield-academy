@@ -1,0 +1,521 @@
+.student-portal {
+  background: #f5efe6;
+  color: #292929;
+}
+
+.portal-intro {
+  max-width: 720px;
+}
+
+.portal-tabs {
+  display: flex;
+  gap: 10px;
+  margin: 32px 0 20px;
+  flex-wrap: wrap;
+}
+
+.portal-tabs button,
+.report-print {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 19px;
+  border: 1px solid #ded2c4;
+  border-radius: 8px;
+  background: #fffdf9;
+  color: #292929;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.portal-tabs button.active,
+.report-print {
+  background: #292929;
+  color: #fffaf4;
+  border-color: #292929;
+}
+
+.student-card {
+  overflow: hidden;
+  background: #fffdf9;
+  border: 1px solid #e2d4c4;
+  border-radius: 16px;
+  box-shadow: 0 14px 40px rgba(41, 41, 41, 0.07);
+}
+
+.student-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 32px;
+  background: #292929;
+  color: #f5efe6;
+  border-bottom: 4px solid #d97736;
+}
+
+.student-identity {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.student-photo {
+  width: 100px;
+  height: 115px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  gap: 5px;
+  background: #f5efe6;
+  color: #a65a2a;
+  border: 3px solid #d97736;
+  border-radius: 9px;
+}
+
+.student-photo span {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 38px;
+  font-weight: 700;
+}
+
+.student-photo small {
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.student-label,
+.student-session span {
+  color: #e9a66f;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.student-heading h3 {
+  margin: 8px 0 5px;
+  font-size: 29px;
+}
+
+.student-heading p {
+  color: #d6d0c8;
+  font-size: 14px;
+}
+
+.student-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  color: #a9d9b6;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.student-session {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: right;
+}
+
+.student-session strong {
+  font-size: 19px;
+}
+
+.student-session small {
+  color: #d6d0c8;
+}
+
+.student-profile-panel {
+  padding: 28px 32px 34px;
+}
+
+.student-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.student-metric {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+  padding: 20px;
+  background: #fffaf4;
+  border: 1px solid #eadfd2;
+  border-radius: 10px;
+}
+
+.metric-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  background: #f3e3d5;
+  color: #bd692f;
+  border-radius: 9px;
+}
+
+.student-metric small {
+  color: #756c63;
+  font-size: 12px;
+}
+
+.student-metric strong {
+  font-size: 27px;
+  line-height: 1.1;
+}
+
+.student-metric > span:last-child {
+  color: #756c63;
+  font-size: 11px;
+}
+
+.attendance-section,
+.student-details {
+  margin-top: 30px;
+  padding-top: 25px;
+  border-top: 1px solid #e9dfd4;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 17px;
+}
+
+.section-heading h4 {
+  font-size: 17px;
+}
+
+.section-heading > strong {
+  color: #bd692f;
+}
+
+.attendance-track {
+  height: 9px;
+  overflow: hidden;
+  background: #e9dfd4;
+  border-radius: 20px;
+}
+
+.attendance-track div {
+  height: 100%;
+  background: #d97736;
+  border-radius: inherit;
+}
+
+.attendance-section > p {
+  margin-top: 10px;
+  color: #756c63;
+  font-size: 13px;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px 18px;
+}
+
+.details-grid div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.details-grid span,
+.report-meta span,
+.report-summary span {
+  color: #756c63;
+  font-size: 12px;
+}
+
+.details-grid strong {
+  font-size: 14px;
+}
+
+.student-report {
+  padding: 30px 32px;
+}
+
+.report-school-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding-bottom: 24px;
+  border-bottom: 2px solid #d97736;
+  text-align: left;
+}
+
+.report-crest {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 60px;
+  background: #292929;
+  color: #e5a16b;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 35px;
+  font-weight: 700;
+  border: 2px solid #d97736;
+  border-radius: 8px 8px 18px 18px;
+}
+
+.report-school-heading h3 {
+  font-size: 21px;
+  letter-spacing: 1px;
+}
+
+.report-school-heading p {
+  margin-top: 5px;
+  color: #bd692f;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.report-meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  padding: 24px 0;
+}
+
+.report-meta div,
+.report-summary div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.report-meta strong {
+  font-size: 13px;
+}
+
+.report-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 12px;
+}
+
+.report-table th,
+.report-table td {
+  padding: 13px 10px;
+  border-bottom: 1px solid #e9dfd4;
+  white-space: nowrap;
+}
+
+.report-table th {
+  background: #292929;
+  color: #fffaf4;
+  font-size: 11px;
+}
+
+.grade-pill {
+  display: inline-block;
+  min-width: 27px;
+  padding: 4px 7px;
+  background: #f3e3d5;
+  color: #9c5426;
+  border-radius: 5px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.report-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 22px;
+  padding: 20px;
+  background: #f5efe6;
+  border-radius: 9px;
+}
+
+.report-summary strong {
+  font-size: 21px;
+}
+
+.report-remarks {
+  display: grid;
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.report-remarks > div {
+  padding: 17px;
+  background: #fffaf4;
+  border-left: 3px solid #d97736;
+  border-radius: 5px;
+}
+
+.report-remarks strong {
+  font-size: 13px;
+}
+
+.report-remarks p {
+  margin-top: 8px;
+  color: #625d57;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.report-signatures {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  margin: 55px 0 30px;
+}
+
+.report-signatures div {
+  padding-top: 10px;
+  border-top: 1px solid #8f857b;
+}
+
+.report-signatures span {
+  color: #625d57;
+  font-size: 11px;
+}
+
+.report-print {
+  margin-top: 5px;
+}
+
+.portal-disclaimer {
+  margin-top: 14px;
+  color: #756c63;
+  font-size: 12px;
+}
+
+@media (max-width: 850px) {
+  .student-metrics,
+  .details-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .student-session {
+    text-align: left;
+  }
+
+  .student-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .student-header,
+  .student-profile-panel,
+  .student-report {
+    padding: 20px;
+  }
+
+  .student-identity {
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .student-photo {
+    width: 76px;
+    height: 94px;
+  }
+
+  .student-photo span {
+    font-size: 30px;
+  }
+
+  .student-heading h3 {
+    font-size: 22px;
+  }
+
+  .student-metrics {
+    gap: 9px;
+  }
+
+  .student-metric {
+    padding: 14px;
+  }
+
+  .student-metric strong {
+    font-size: 23px;
+  }
+
+  .details-grid {
+    gap: 18px 12px;
+  }
+
+  .report-meta {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .report-school-heading h3 {
+    font-size: 17px;
+  }
+
+  .report-signatures {
+    gap: 25px;
+  }
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+
+  body {
+    background: white !important;
+  }
+
+  body * {
+    visibility: hidden;
+  }
+
+  .student-report,
+  .student-report * {
+    visibility: visible;
+  }
+
+  .student-report {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    padding: 0;
+    background: white;
+  }
+
+  .report-print {
+    display: none !important;
+  }
+
+  .report-table {
+    font-size: 10px;
+  }
+
+  .report-table th,
+  .report-table td {
+    padding: 8px 6px;
+  }
+
+  .report-remarks > div,
+  .report-summary {
+    break-inside: avoid;
+  }
+}
